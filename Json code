@@ -1,0 +1,12 @@
+{
+  "name": "aquasafe",
+  "version": "1.0.0",
+  "description": "AquaSafe - Smart Water Monitoring Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
